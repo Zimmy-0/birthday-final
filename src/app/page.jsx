@@ -6,7 +6,6 @@ import Loader from "./components/Loader"
 import Countdown from "./components/Countdown"
 import Celebration from "./components/Celebration"
 import HappyBirthday from "./components/HappyBirthday"
-import PhotoGallery from "./components/PhotoGallery"
 import Letter from "./components/Letter"
 import { motion } from "motion/react"
 
@@ -29,7 +28,6 @@ export default function BirthdayApp() {
       ? <Countdown key="countdown" onComplete={() => setisBirthdayOver(true)} birthdayDate={birthdayDate} />
       : <Celebration key="celebration" onNext={() => setCurrentScreen(1)} onMusicStart={() => setMusicStarted(true)} />,
     <HappyBirthday key="happy" onNext={() => setCurrentScreen(2)} />,
-    <PhotoGallery key="gallery" onNext={() => setCurrentScreen(3)} />,
     <Letter key="letter" />,
   ]
 

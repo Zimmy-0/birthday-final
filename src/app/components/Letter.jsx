@@ -19,13 +19,11 @@ export default function Letter() {
 
     When I'm with you, I feel calm and all my worries just disappear. Times passess by so quickly and when you leave all my heart says is " Can you just stay a little longer?". You may not realize it, but you've given me so much laughter when I needed it, peace when my mind was restless and a kind of love that I never thought I'd find.
 
-    I don't know what the future holds but I do know one thing that you are the most precious part of my life. And I will try my best to keep you happy forever.
+    I don't know what the future holds but I do know one thing that you are the most precious part of my life. And I'll do everything I can to keep you happy. Don't let anyone bring you down, you look the best when you are smiling.
     
-    And on this birthday, I just want to celebrate you, your smile, your heart and your existence.
+    Today on your birthday, I just want to celebrate you, your smile, your heart and your existence. I'm sorry I can't be with you right now, but Insha'Allah, next year I'll be there to celebrate by your side.
 
-    Thank you for letting me be a part of your life.
-
-    `
+    Thank you for letting me be a part of your life. May Allah fill your life with all the happiness in the world.`
 
     useEffect(() => {
         if (showText) {
